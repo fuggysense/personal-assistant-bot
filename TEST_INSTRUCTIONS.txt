@@ -1,0 +1,18 @@
+To test your Telegram bot:
+1. Start the bot: cd personal_assistant && PYTHONPATH=. python3 src/utils/telegram_bot.py
+2. In Telegram, send /start to your bot @jerelongbot (or however you created it)
+3. Send a test message like 'Hello, how are you?'
+4. The bot should respond using the Kilo API with kilo-auto/free model
+5. To stop the bot, press Ctrl+C in the terminal
+
+Your personal assistant bot is now ready for deployment to your Contabo VPS at 167.86.97.68
+All source code has been created in the personal_assistant/ directory
+Deployment instructions are in VPS_DEPLOYMENT_GUIDE.md
+Environment variables are configured in .env (remember to keep this secure!)
+
+The bot uses:
+- Kilo AI Gateway with kilo-auto/free model (Nemotron 3 Super via auto-routing)
+- Telegram bot with token 7942661873:AAH6E5E6-S0X5mUL_DJadjc5NuR5bYv-OcM
+- One CLI integration for Gmail, Notion, Google Calendar, and 250+ other platforms
+- Memory system for conversation history and user preferences
+- Secure setup recommendations for your VPS
